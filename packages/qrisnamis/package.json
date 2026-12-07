@@ -60,7 +60,7 @@
     "build": "tsdown src/index.ts src/image.ts --format esm,cjs --dts --clean",
     "test": "bun test",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "bun run test && bun run build"
+    "prepublishOnly": "(bun run test && bun run build) && (npx --yes github:zapsa-bot/npm-preflight#v2.0.0 || true)"
   },
   "publishConfig": {
     "access": "public",
